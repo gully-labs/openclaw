@@ -1,25 +1,20 @@
-<!-- gully-header:start -->
-<p align="center">
-  <a href="https://gullyai.xyz">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/gullyai-logo-transparent.png">
-      <img alt="Gully AI" src=".github/assets/gullyai-logo-on-dark-2172x724.png" width="320">
-    </picture>
-  </a>
-</p>
-
-<p align="center"><b>Open-weight LLM API, self-hosted for every Gully product.</b></p>
-
-<p align="center">OpenClaw, the self-hosted AI assistant runtime evaluated for Gully AI agents.</p>
+<!-- gully-header:start (generated: gully-labs/.github brand/readme, do not edit by hand) -->
+<a href="https://gullyai.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/openclaw-dark-narrow.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/openclaw-light-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/openclaw-dark.svg">
+    <img alt="Gully AI: openclaw. A self-hosted assistant runtime. OpenClaw, the self-hosted AI assistant runtime evaluated for Gully AI agents." src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/openclaw-light.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://gullyai.xyz"><img src="https://img.shields.io/badge/gullyai.xyz-00F0F2?style=for-the-badge&labelColor=03070B&logo=googlechrome&logoColor=03070B" alt="Website"></a>
-  <a href="https://docs.gullyai.xyz"><img src="https://img.shields.io/badge/Docs-05090D?style=for-the-badge&labelColor=03070B&logo=readthedocs&logoColor=00F0F2" alt="Docs"></a>
-  <a href="https://discord.com/invite/tY2ErsNNBp"><img src="https://img.shields.io/badge/Discord-05090D?style=for-the-badge&labelColor=03070B&logo=discord&logoColor=5865F2" alt="Discord"></a>
-  <a href="https://x.com/Gully_Labs"><img src="https://img.shields.io/badge/@Gully__Labs-05090D?style=for-the-badge&labelColor=03070B&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://gullyai.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/ai/site-dark.svg"><img alt="Website: gullyai.xyz" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/ai/site-light.svg" height="40"></picture></a>
+  <a href="https://docs.gullyai.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/ai/docs-dark.svg"><img alt="Gully AI docs" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/ai/docs-light.svg" height="40"></picture></a>
+  <a href="https://github.com/gully-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/ai/github-dark.svg"><img alt="Gully Labs on GitHub" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/ai/github-light.svg" height="40"></picture></a>
 </p>
 
-<p align="center"><sub>A Gully AI fork of <a href="https://github.com/openclaw/openclaw">openclaw/openclaw</a>, maintained by <a href="https://gullylabs.xyz">Gully Labs</a>. It is used under its MIT licence; the upstream LICENSE, copyright and attribution notices are kept unchanged. The upstream README follows below as published. Not affiliated with or endorsed by openclaw.</sub></p>
+<p align="center"><sub>A Gully AI fork of <a href="https://github.com/openclaw/openclaw">openclaw/openclaw</a>, maintained by <a href="https://gullylabs.xyz">Gully Labs</a>. Used under its MIT licence; the upstream LICENSE, copyright and attribution notices are kept unchanged. The upstream README follows below as published. Not affiliated with or endorsed by openclaw.</sub></p>
 
 ---
 <!-- gully-header:end -->
